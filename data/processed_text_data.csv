@@ -1,0 +1,11 @@
+text,label,cleaned_text,perplexity,burstiness
+The quick brown fox jumps over the lazy dog.,human,the quick brown fox jumps over the lazy dog,7.999999936000001,0
+She sells seashells by the seashore.,human,she sells seashells by the seashore,5.999999964000001,0
+"To be or not to be, that is the question.",human,to be or not to be that is the question,7.999999936000001,0
+I have a dream that one day this nation will rise up.,human,i have a dream that one day this nation will rise up,11.999999856000002,0
+The old man and the sea is a classic novel.,human,the old man and the sea is a classic novel,8.999999919,0
+"The fast, cinnamon-colored fox gracefully leaps across the slumbering canine.",ai,the fast cinnamoncolored fox gracefully leaps across the slumbering canine,8.999999919,0
+She markets marine bivalve exoskeletons along the coastal shoreline.,ai,she markets marine bivalve exoskeletons along the coastal shoreline,8.999999919,0
+The fundamental query revolves around the dichotomy of existence versus non-existence.,ai,the fundamental query revolves around the dichotomy of existence versus nonexistence,9.9999999,0
+"It is my aspiration that this country will, at a future time, ascend.",ai,it is my aspiration that this country will at a future time ascend,12.999999831000006,0
+The elderly gentleman and the ocean is a renowned literary work.,ai,the elderly gentleman and the ocean is a renowned literary work,9.9999999,0
