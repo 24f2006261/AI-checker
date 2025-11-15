@@ -1,0 +1,9 @@
+# Ignore the models directory
+models/
+
+# Ignore Python compiled files and caches
+__pycache__/
+*.pyc
+
+# Ignore log files
+*.log
